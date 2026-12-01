@@ -1,7 +1,4 @@
 def dec_to_bin(cislo):
-    # funkce prevede cislo na binarni reprezentaci (cislo muze byt str i int!!!)
-    # 7 -> "111"
-    # 5 -> "101"
     cislo = int(cislo)
     return bin(cislo)[2:]
 
